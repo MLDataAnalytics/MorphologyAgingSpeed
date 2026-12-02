@@ -1,7 +1,7 @@
 # Morphology-based Brain Aging Speed
 
-Implementation for **Interpretable Local-to-Global Estimation of Brain
-Aging Speed From Morphological Changes Using Longitudinal Structural MRI Data**,
+Implementation for [**Interpretable Local-to-Global Estimation of Brain
+Aging Speed From Morphological Changes Using Longitudinal Structural MRI Data**](https://www.biorxiv.org/content/10.64898/2026.07.13.737874v1),
 Yuanwang Zhang, Hongming Li, and Yong Fan, MICCAI 2026.
 [Paper DOI](https://doi.org/10.1007/978-3-032-38172-9_31).
 
